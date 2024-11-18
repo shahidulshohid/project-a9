@@ -6,6 +6,7 @@ import BrandDetails from "../components/BrandDetails/BrandDetails";
 import MyProfilePage from "../components/MyProfilePage/MyProfilePage";
 import RegistersPage from "../components/RegistersPage/RegistersPage";
 import LoginPage from "../components/LoginPage/LoginPage";
+import ErrorPage from "../components/ErrorPage/ErrorPage";
 
 const router = createBrowserRouter([
     {
@@ -29,12 +30,7 @@ const router = createBrowserRouter([
         {
           path:'/brands/:id',
           element:<BrandDetails></BrandDetails>,
-          loader: async({params}) => {
-            const res = await fetch('/brands.json')
-            const data = await res.json()
-            const singleData = data.find(data => data.id == params.id)
-            return singleData
-          }
+          loader:()=> fetch('/brands.json')
         },
         {
           path:'/myProfile',
@@ -47,6 +43,10 @@ const router = createBrowserRouter([
         {
           path:'/login',
           element:<LoginPage></LoginPage>
+        },
+        {
+          path:'*',
+          element: <ErrorPage></ErrorPage>
         }
       ]
     },
