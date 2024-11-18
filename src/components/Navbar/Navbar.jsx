@@ -2,6 +2,7 @@ import { NavLink } from "react-router-dom";
 import { AiOutlineHome } from "react-icons/ai";
 import { TbBrandCoinbase } from "react-icons/tb";
 import { CgProfile } from "react-icons/cg";
+import { RiCoupon2Fill } from "react-icons/ri";
 
 const Navbar = () => {
   const links = (
@@ -38,7 +39,7 @@ const Navbar = () => {
             {links}
           </ul>
         </div>
-        <a className="text-3xl bold">Coupon</a>
+        <NavLink className='flex items-center text-3xl font-bold gap-1'><RiCoupon2Fill />Coupon</NavLink>
       </div>
       <div className="navbar-center hidden lg:flex">
         <ul className="menu menu-horizontal px-1">
