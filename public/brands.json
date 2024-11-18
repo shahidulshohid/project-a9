@@ -1,0 +1,213 @@
+[
+  {
+    "id": "1",
+    "description": "Daraz offers millions of products across various categories, including electronics, fashion, beauty,",
+    "shop_link": "https://www.daraz.com.bd",
+    "brand_name": "Daraz",
+    "brand_logo": "https://i.ibb.co.com/RbBp3by/logo-search-grid-2x.png",
+    "category": "Electronics",
+    "rating": 4.6,
+    "coupons": [
+      {
+        "coupon_code": "TECH25",
+        "description": "25% off on all smartphones",
+        "expiry_date": "2024-12-31",
+        "condition": "Minimum order $100",
+        "coupon_type": "Percentage Discount"
+      },
+      {
+        "coupon_code": "GADGET10",
+        "description": "10% off on all accessories",
+        "expiry_date": "2024-11-30",
+        "condition": "No minimum order required",
+        "coupon_type": "Percentage Discount"
+      }
+    ],
+    "isSaleOn": true
+  },
+  {
+    "id": "2",
+    "description": "Sleek and modern, usually presented in black or white, symbolizing innovation and high-quality technology products.",
+    "shop_link": "https://www.apple.com/",
+    "brand_name": "Apple Inc",
+    "brand_logo": "https://i.ibb.co.com/Tbz3T84/8ed3d547-94ff-48e1-9f20-8c14a7030a02-2000x2000.jpg",
+    "category": "Fashion",
+    "rating": 4.3,
+    "coupons": [
+      {
+        "coupon_code": "STYLE15",
+        "description": "15% off on all clothing",
+        "expiry_date": "2024-12-15",
+        "condition": "Minimum order of $50",
+        "coupon_type": "Percentage Discount"
+      }
+    ],
+    "isSaleOn": false
+  },
+  {
+    "id": "3",
+    "description": "The arrow signifies that they sell everything from A to Z and conveys a friendly, approachable brand",
+    "shop_link": "https://www.amazon.com/",
+    "brand_name": "Amazon",
+    "brand_logo": "https://i.ibb.co.com/XsTjktW/images.png",
+    "category": "Home & Kitchen",
+    "rating": 4.7,
+    "coupons": [
+      {
+        "coupon_code": "HOME100",
+        "description": "Flat $100 off on orders above $500",
+        "expiry_date": "2024-11-30",
+        "condition": "Order must be $500 or more",
+        "coupon_type": "Flat Discount"
+      },
+      {
+        "coupon_code": "KITCHEN20",
+        "description": "20% off on kitchen appliances",
+        "expiry_date": "2024-12-05",
+        "condition": "Applicable only on select items",
+        "coupon_type": "Percentage Discount"
+      }
+    ],
+    "isSaleOn": true
+  },
+  {
+    "id": "4",
+    "description": "A simple, fluid checkmark-like shape that represents movement and speed, embodying athleticism",
+    "shop_link": "https://www.nike.com/",
+    "brand_name": "Nike",
+    "brand_logo": "https://i.ibb.co.com/3M0nZvc/002-nike-logos-swoosh-white.webp",
+    "category": "Sports & Outdoors",
+    "rating": 4.2,
+    "coupons": [
+      {
+        "coupon_code": "FITNESS10",
+        "description": "10% off on all fitness gear",
+        "expiry_date": "2024-11-25",
+        "condition": "No minimum order required",
+        "coupon_type": "Percentage Discount"
+      }
+    ],
+    "isSaleOn": false
+  },
+  {
+    "id": "5",
+    "description": "The multi-colored letters represent diversity and innovation.",
+    "shop_link": "https://www.google.co.uk/",
+    "brand_name": "Google",
+    "brand_logo": "https://i.ibb.co.com/m9Y5jZY/google-icon-isolated-3d-render-illustration-47987-9777.jpg",
+    "category": "Beauty & Personal Care",
+    "rating": 4.8,
+    "coupons": [
+      {
+        "coupon_code": "BEAUTY20",
+        "description": "20% off on all skincare products",
+        "expiry_date": "2024-12-20",
+        "condition": "No minimum order required",
+        "coupon_type": "Percentage Discount"
+      },
+      {
+        "coupon_code": "MAKEUP30",
+        "description": "30% off on makeup essentials",
+        "expiry_date": "2024-12-10",
+        "condition": "Applies to makeup items only",
+        "coupon_type": "Percentage Discount"
+      }
+    ],
+    "isSaleOn": true
+  },
+  {
+    "id": "6",
+    "description": " This logo reflects the company's diverse product offerings and its focus on technology.",
+    "shop_link": "https://www.microsoft.com/en-us/",
+    "brand_name": "Microsoft",
+    "brand_logo": "https://i.ibb.co.com/f1C5GFJ/Microsoft-logo-svg.png",
+    "category": "Accessories",
+    "rating": 4.9,
+    "coupons": [
+      {
+        "coupon_code": "WATCH10",
+        "description": "10% off on all watches",
+        "expiry_date": "2024-12-25",
+        "condition": "Minimum purchase $200",
+        "coupon_type": "Percentage Discount"
+      }
+    ],
+    "isSaleOn": false
+  },
+  {
+    "id": "7",
+    "description": "Red and white color scheme, symbolizing energy and excitement, with a timeless, classic feel",
+    "shop_link": "https://www.coca-colacompany.com/",
+    "brand_name": "Coca-Cola",
+    "brand_logo": "https://i.ibb.co.com/MsRd9mZ/coca-cola-energy-summer-element-600nw-2271021211.webp",
+    "category": "Footwear",
+    "rating": 4.4,
+    "coupons": [
+      {
+        "coupon_code": "SHOES20",
+        "description": "20% off on all footwear",
+        "expiry_date": "2024-11-30",
+        "condition": "Minimum purchase $50",
+        "coupon_type": "Percentage Discount"
+      }
+    ],
+    "isSaleOn": true
+  },
+  {
+    "id": "8",
+    "description": "A simple yet powerful design that represents reliability and global reach",
+    "shop_link": "https://www.samsung.com/us/",
+    "brand_name": "Samsung",
+    "brand_logo": "https://i.ibb.co.com/DV4Hz5b/256-144-4.jpg",
+    "category": "Furniture",
+    "rating": 4.3,
+    "coupons": [
+      {
+        "coupon_code": "FURNITURE50",
+        "description": "Flat $50 off on orders above $300",
+        "expiry_date": "2024-12-10",
+        "condition": "Minimum order $300",
+        "coupon_type": "Flat Discount"
+      }
+    ],
+    "isSaleOn": true
+  },
+  {
+    "id": "9",
+    "description": "Represents the American heritage of the brand and evokes a sense of fun and refreshment.",
+    "shop_link": "https://www.pepsi.com/",
+    "brand_name": "Pepsi",
+    "brand_logo": "https://i.ibb.co.com/Bt06HZH/Pepsi-2023-svg.png",
+    "category": "Groceries",
+    "rating": 4.5,
+    "coupons": [
+      {
+        "coupon_code": "GROCERY5",
+        "description": "5% off on your first order",
+        "expiry_date": "2024-12-01",
+        "condition": "For first-time customers only",
+        "coupon_type": "Percentage Discount"
+      }
+    ],
+    "isSaleOn": false
+  },
+  {
+    "id": "10",
+    "description": "Simple and recognizable, the design reflects the company’s focus on content and entertainment.",
+    "shop_link": "https://www.netflix.com/bd/",
+    "brand_name": "Netflix",
+    "brand_logo": "https://i.ibb.co.com/w0h7CHZ/Brand-Assets-Logos-01-Wordmark.jpg",
+    "category": "Books & Stationery",
+    "rating": 4.6,
+    "coupons": [
+      {
+        "coupon_code": "BOOK10",
+        "description": "10% off on all books",
+        "expiry_date": "2024-11-30",
+        "condition": "No minimum order required",
+        "coupon_type": "Percentage Discount"
+      }
+    ],
+    "isSaleOn": true
+  }
+]
