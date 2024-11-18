@@ -47,7 +47,10 @@ const Navbar = () => {
         </ul>
       </div>
       <div className="navbar-end">
-        <a className="btn">Button</a>
+        <div className="flex gap-3">
+        <button className="btn btn-secondary text-2xl">Login</button>
+        <button className="btn btn-secondary text-2xl">Register</button>
+        </div>
       </div>
     </div>
   );

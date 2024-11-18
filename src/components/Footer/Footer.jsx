@@ -2,15 +2,15 @@
 import { FaFacebook, FaInstagram, FaLinkedin, FaTwitter } from "react-icons/fa";
 const Footer = () => {
   return (
-    <footer className="footer footer-center bg-gray-500 text-base-content rounded p-10 my-12">
+    <footer className="footer footer-center bg-gray-300 text-base-content rounded p-10 my-12">
       <nav className="grid grid-flow-col gap-4">
-        <a className="link link-hover">About us</a>
+        <a className="link link-hover">Brand</a>
+        <a className="link link-hover">My profile</a>
+        <a className="link link-hover">Our team</a>
         <a className="link link-hover">Contact</a>
-        <a className="link link-hover">Jobs</a>
-        <a className="link link-hover">Press kit</a>
       </nav>
       <nav>
-        <div className="grid grid-flow-col gap-4">
+        <div className="grid grid-flow-col gap-4 text-2xl">
         <FaFacebook />
         <FaInstagram></FaInstagram>
         <FaTwitter></FaTwitter>
@@ -18,7 +18,7 @@ const Footer = () => {
         </div>
       </nav>
       <aside>
-        <p className="text-base-100">
+        <p>
           Copyright © {new Date().getFullYear()} - All right reserved by Coupon collection
           Industries Ltd
         </p>
