@@ -26,7 +26,7 @@ const AuthProvider = ({ children }) => {
   };
 
   const manageProfile = (name, image)=> {
-    setLoading(true)
+    // setLoading(true)
     updateProfile(auth.currentUser,  {
       displayName:name, photoURL: image
     })

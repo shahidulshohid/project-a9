@@ -8,6 +8,7 @@ import RegistersPage from "../components/RegistersPage/RegistersPage";
 import LoginPage from "../components/LoginPage/LoginPage";
 import ErrorPage from "../components/ErrorPage/ErrorPage";
 import PrivateRoute from "../components/PrivateRoute/PrivateRoute";
+import UpdateProfile from "../components/UpdateProfile/UpdateProfile";
 
 const router = createBrowserRouter([
     {
@@ -53,6 +54,10 @@ const router = createBrowserRouter([
         {
           path:'*',
           element: <ErrorPage></ErrorPage>
+        },
+        {
+          path:'/updateProfile',
+          element: <UpdateProfile></UpdateProfile>
         }
       ]
     },

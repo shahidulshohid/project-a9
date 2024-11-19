@@ -16,9 +16,9 @@ const MyProfilePage = () => {
                     }
                 </div>
                 <div>
-                    <h3 className="text-3xl my-3 font-semibold"> Name: {user?.displayName}</h3>
-                    <p className="text-xl font-semibold">Email: {user?.email}</p>
-                    <NavLink><button className="btn text-xl mt-4">Update</button></NavLink>
+                    <h3 className="text-3xl my-3 font-semibold">{user?.displayName}</h3>
+                    <p className="text-xl font-semibold">{user?.email}</p>
+                    <NavLink to='/updateProfile'><button className="btn text-xl mt-4">Update</button></NavLink>
                 </div>
                 </div>
             </div>
