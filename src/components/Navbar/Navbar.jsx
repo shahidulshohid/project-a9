@@ -3,13 +3,31 @@ import { AiOutlineHome } from "react-icons/ai";
 import { TbBrandCoinbase } from "react-icons/tb";
 import { CgProfile } from "react-icons/cg";
 import { RiCoupon2Fill } from "react-icons/ri";
+import { useContext } from "react";
+import { AuthContext } from "../AuthProvider/AuthProvider";
 
 const Navbar = () => {
+  const { user } = useContext(AuthContext);
   const links = (
     <>
-      <li className="text-xl ml-1 bg-none"><NavLink to="/"><AiOutlineHome />Home</NavLink></li>
-      <li className="text-xl ml-1 bg-none"><NavLink to="/brands"><TbBrandCoinbase />Brands</NavLink></li>
-      <li className="text-xl ml-1 bg-none"><NavLink to="/myProfile"><CgProfile />My Profile</NavLink></li>
+      <li className="text-xl ml-1 bg-none">
+        <NavLink to="/">
+          <AiOutlineHome />
+          Home
+        </NavLink>
+      </li>
+      <li className="text-xl ml-1 bg-none">
+        <NavLink to="/brands">
+          <TbBrandCoinbase />
+          Brands
+        </NavLink>
+      </li>
+      <li className="text-xl ml-1 bg-none">
+        <NavLink to="/myProfile">
+          <CgProfile />
+          My Profile
+        </NavLink>
+      </li>
     </>
   );
   return (
@@ -22,7 +40,7 @@ const Navbar = () => {
               className="h-5 w-5"
               fill="none"
               viewBox="0 0 24 24"
-            //   stroke="currentColor"
+              //   stroke="currentColor"
             >
               <path
                 strokeLinecap="round"
@@ -39,17 +57,36 @@ const Navbar = () => {
             {links}
           </ul>
         </div>
-        <NavLink className='flex items-center text-3xl font-bold gap-1'><RiCoupon2Fill />Coupon</NavLink>
+        <NavLink className="flex items-center text-3xl font-bold gap-1">
+          <RiCoupon2Fill />
+          Coupon
+        </NavLink>
       </div>
       <div className="navbar-center hidden lg:flex">
-        <ul className="menu menu-horizontal px-1">
-        {links}
-        </ul>
+        <ul className="menu menu-horizontal px-1">{links}</ul>
       </div>
       <div className="navbar-end">
-        <div className="flex gap-3">
-        <button className="btn btn-secondary text-2xl">Login</button>
-        <button className="btn btn-secondary text-2xl">Register</button>
+        <div className="flex items-center gap-3">
+          {user && <p>{user.email}</p>}
+          {user && (
+            <img
+              className="w-10 h-10 rounded-full"
+              src={user.photoURL}
+              alt=""
+            />
+          )}
+          {user ? (
+            <NavLink className="btn btn-secondary text-2xl">LogOut</NavLink>
+          ) : (
+            <div className="flex gap-2">
+              <NavLink to="/login">
+                <button className="btn btn-secondary text-2xl">Login</button>
+              </NavLink>
+              <NavLink to="/register">
+                <button className="btn btn-secondary text-2xl">Register</button>
+              </NavLink>
+            </div>
+          )}
         </div>
       </div>
     </div>

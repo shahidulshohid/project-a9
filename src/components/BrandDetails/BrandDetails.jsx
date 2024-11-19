@@ -5,7 +5,7 @@ import { useLoaderData } from "react-router-dom";
 
 const BrandDetails = () => {
     const singleData = useLoaderData()
-    console.log(singleData)
+    // console.log(singleData)
     return (
         <div className="mt-12 mb-24">
            <div className="text-center flex flex-col items-center gap-4">

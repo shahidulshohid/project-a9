@@ -43,7 +43,7 @@ const router = createBrowserRouter([
           element: <MyProfilePage></MyProfilePage>
         },
         {
-          path:'/registers',
+          path:'/register',
           element: <RegistersPage></RegistersPage>
         },
         {

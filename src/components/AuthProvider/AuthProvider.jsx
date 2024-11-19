@@ -32,7 +32,9 @@ const AuthProvider = ({ children }) => {
   };
 
   const authInfo = {
+    handleRegister,
     handleGoogleLogin,
+    user,
   };
 
   useEffect(() => {
