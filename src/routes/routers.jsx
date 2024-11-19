@@ -30,7 +30,13 @@ const router = createBrowserRouter([
         {
           path:'/brands/:id',
           element:<BrandDetails></BrandDetails>,
-          loader:()=> fetch('/brands.json')
+          // loader: ()=> fetch('/brands.json'),
+          loader: async({params})=>{
+            const res = await fetch('/brands.json')
+            const data = await res.json()
+            const singleData =data.find(d => d.id == params.id)
+            return singleData
+          }
         },
         {
           path:'/myProfile',

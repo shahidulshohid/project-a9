@@ -1,16 +1,17 @@
 
-import { useLoaderData } from "react-router-dom";
+
 import SingleCoupon from "../SingleCoupon/SingleCoupon";
+import { useLoaderData } from "react-router-dom";
 
 const BrandDetails = () => {
-    const data = useLoaderData()
-    console.log(data.coupons)
+    const singleData = useLoaderData()
+    console.log(singleData)
     return (
         <div className="mt-12 mb-24">
            <div className="text-center flex flex-col items-center gap-4">
-           <h2 className="text-3xl font-bold">{data.brand_name}</h2>
+           <h2 className="text-3xl font-bold">{singleData.brand_name}</h2>
             <div>
-                <img className="w-[300px] h-[150px] rounded-xl" src={data.brand_logo} alt="" />
+                <img className="w-[300px] h-[150px] rounded-xl" src={singleData.brand_logo} alt="" />
             </div>
             <div className="flex gap-12">
             <div className="rating">
@@ -26,13 +27,13 @@ const BrandDetails = () => {
               <input type="radio" name="rating-1" className="mask mask-star text-2xl" />
             </div>
             <div>
-            <p className="text-2xl font-semibold">{data.rating}</p>
+            <p className="text-2xl font-semibold">{singleData.rating}</p>
             </div>
           </div>
            </div>
             <div className="flex justify-center items-center mt-10 gap-6">
             {
-               data.coupons.map((singleCoupon, idx) => <SingleCoupon key={idx} singleCoupon={singleCoupon} brandLink={data.shop_link}></SingleCoupon>) 
+               singleData.coupons.map((singleCoupon, idx) => <SingleCoupon key={idx} singleCoupon={singleCoupon} brandLink={singleData.shop_link}></SingleCoupon>) 
             }
             </div>
         </div>
