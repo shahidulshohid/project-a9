@@ -7,7 +7,7 @@ import { useContext } from "react";
 import { AuthContext } from "../AuthProvider/AuthProvider";
 
 const Navbar = () => {
-  const { user } = useContext(AuthContext);
+  const { user, handleLogout } = useContext(AuthContext);
   const links = (
     <>
       <li className="text-xl ml-1 bg-none">
@@ -76,7 +76,7 @@ const Navbar = () => {
             />
           )}
           {user ? (
-            <NavLink className="btn btn-secondary text-2xl">LogOut</NavLink>
+            <NavLink onClick={handleLogout} className="btn btn-secondary text-2xl">LogOut</NavLink>
           ) : (
             <div className="flex gap-2">
               <NavLink to="/login">
