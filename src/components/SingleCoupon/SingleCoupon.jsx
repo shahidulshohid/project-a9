@@ -15,7 +15,7 @@ const SingleCoupon = ({ singleCoupon, brandLink }) => {
         window.open(brandLink, `_blank`)
     }
   return (
-    <div className="card w-96 bg-gray-100">
+    <div className="card w-96 bg-purple-400">
       <div className="card-body text-center">
         <h2 className="text-2xl text-black">{singleCoupon.coupon_code}</h2>
         <p className="text-xl text-gray-900">{singleCoupon.coupon_type}</p>

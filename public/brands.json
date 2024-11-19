@@ -21,6 +21,13 @@
         "expiry_date": "2024-11-30",
         "condition": "No minimum order required",
         "coupon_type": "Percentage Discount"
+      },
+      {
+        "coupon_code": "GADGET100",
+        "description": "50% off on all accessories",
+        "expiry_date": "2024-12-30",
+        "condition": "Minimum order $500",
+        "coupon_type": "Percentage Discount"
       }
     ],
     "isSaleOn": true
@@ -38,6 +45,20 @@
         "coupon_code": "STYLE15",
         "description": "15% off on all clothing",
         "expiry_date": "2024-12-15",
+        "condition": "Minimum order of $50",
+        "coupon_type": "Percentage Discount"
+      },
+      {
+        "coupon_code": "STYLE153",
+        "description": "25% off on all clothing",
+        "expiry_date": "2024-2-15",
+        "condition": "Minimum order of $150",
+        "coupon_type": "Percentage Discount"
+      },
+      {
+        "coupon_code": "STYLE154",
+        "description": "18% off on all clothing",
+        "expiry_date": "2024-1-15",
         "condition": "Minimum order of $50",
         "coupon_type": "Percentage Discount"
       }
@@ -85,6 +106,13 @@
         "expiry_date": "2024-11-25",
         "condition": "No minimum order required",
         "coupon_type": "Percentage Discount"
+      },
+      {
+        "coupon_code": "FITNESS50",
+        "description": "50% off on all fitness gear",
+        "expiry_date": "2024-11-25",
+        "condition": "No minimum order required",
+        "coupon_type": "Percentage Discount"
       }
     ],
     "isSaleOn": false
@@ -125,8 +153,15 @@
     "rating": 4.9,
     "coupons": [
       {
-        "coupon_code": "WATCH10",
+        "coupon_code": "WATCH150",
         "description": "10% off on all watches",
+        "expiry_date": "2024-12-25",
+        "condition": "Minimum purchase $420",
+        "coupon_type": "Percentage Discount"
+      },
+      {
+        "coupon_code": "WATCH10",
+        "description": "80% off on all watches",
         "expiry_date": "2024-12-25",
         "condition": "Minimum purchase $200",
         "coupon_type": "Percentage Discount"
@@ -143,6 +178,13 @@
     "category": "Footwear",
     "rating": 4.4,
     "coupons": [
+      {
+        "coupon_code": "SHOES250",
+        "description": "50% off on all footwear",
+        "expiry_date": "2024-1-30",
+        "condition": "Minimum purchase $550",
+        "coupon_type": "Percentage Discount"
+      },
       {
         "coupon_code": "SHOES20",
         "description": "20% off on all footwear",
@@ -163,6 +205,13 @@
     "rating": 4.3,
     "coupons": [
       {
+        "coupon_code": "FURNITURE250",
+        "description": "Flat $50 off on orders above $300",
+        "expiry_date": "2024-1-10",
+        "condition": "Minimum order $600",
+        "coupon_type": "Flat Discount"
+      },
+      {
         "coupon_code": "FURNITURE50",
         "description": "Flat $50 off on orders above $300",
         "expiry_date": "2024-12-10",
@@ -182,6 +231,13 @@
     "rating": 4.5,
     "coupons": [
       {
+        "coupon_code": "GROCERY50",
+        "description": "55% off on your first order",
+        "expiry_date": "2024-2-01",
+        "condition": "For first-time customers only",
+        "coupon_type": "Percentage Discount"
+      },
+      {
         "coupon_code": "GROCERY5",
         "description": "5% off on your first order",
         "expiry_date": "2024-12-01",
@@ -200,6 +256,13 @@
     "category": "Books & Stationery",
     "rating": 4.6,
     "coupons": [
+      {
+        "coupon_code": "BOOK102",
+        "description": "10% off on all books",
+        "expiry_date": "2024-12-3",
+        "condition": "For first-time customers only",
+        "coupon_type": "Percentage Discount"
+      },
       {
         "coupon_code": "BOOK10",
         "description": "10% off on all books",
