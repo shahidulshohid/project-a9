@@ -9,7 +9,7 @@ const HomePage = () => {
   return (
     <div>
       <Banner></Banner>
-      <section className="my-24">
+      <section className="my-16">
         <h1 className="text-4xl text-center font-bold mt-12 mb-6 animate__animated animate__bounce animate__zoomIn animate__slower 	3s">
           Top Brands
         </h1>

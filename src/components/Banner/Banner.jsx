@@ -7,46 +7,52 @@ import bannerImg6 from '../../assets/banner6.jpg'
 import bannerImg7 from '../../assets/banner7.jpg'
 import bannerImg8 from '../../assets/banner8.jpg'
 
-import { Swiper, SwiperSlide } from "swiper/react";
+import { Swiper, SwiperSlide } from 'swiper/react';
 import 'swiper/css';
-import 'swiper/css/navigation'
-import { Navigation, Pagination, Scrollbar, A11y } from 'swiper/modules';
+import 'swiper/css/pagination';
+import 'swiper/css/navigation';
+import { Autoplay, Pagination, Navigation } from 'swiper/modules';
 
 const Banner = () => {
   return (
     <div className='mt-12'>
-        <Swiper
-    // install Swiper modules
-    modules={[Navigation, Pagination, Scrollbar, A11y]}
-    spaceBetween={50}
-    slidesPerView={3}
-    navigation
-    pagination={{ clickable: true }}
-    scrollbar={{ draggable: true }}
-  >
+    <Swiper
+        spaceBetween={30}
+        centeredSlides={true}
+        autoplay={{
+          delay: 2500,
+          disableOnInteraction: false,
+        }}
+        pagination={{
+          clickable: true,
+        }}
+        navigation={true}
+        modules={[Autoplay, Pagination, Navigation]}
+        className="mySwiper"
+      >
     <SwiperSlide>
-        <img className='h-[300px]  w-full' src={bannerImg1} alt="" />
+        <img className='h-[350px] w-full object-cover rounded-xl' src={bannerImg1} alt="" />
     </SwiperSlide>
     <SwiperSlide>
-        <img className='h-[300px]  w-full' src={bannerImg2} alt="" />
+        <img className='h-[350px] w-full object-cover rounded-xl' src={bannerImg2} alt="" />
     </SwiperSlide>
     <SwiperSlide>
-        <img className='h-[300px]  w-full' src={bannerImg3} alt="" />
+        <img className='h-[350px] w-full object-cover rounded-xl' src={bannerImg3} alt="" />
     </SwiperSlide>
     <SwiperSlide>
-        <img className='h-[300px]  w-full' src={bannerImg4} alt="" />
+        <img className='h-[350px] w-full object-cover rounded-xl' src={bannerImg4} alt="" />
     </SwiperSlide>
     <SwiperSlide>
-        <img className='h-[300px]  w-full' src={bannerImg5} alt="" />
+        <img className='h-[350px] w-full object-cover rounded-xl' src={bannerImg5} alt="" />
     </SwiperSlide>
     <SwiperSlide>
-        <img className='h-[300px]  w-full' src={bannerImg6} alt="" />
+        <img className='h-[350px] w-full object-cover rounded-xl' src={bannerImg6} alt="" />
     </SwiperSlide>
     <SwiperSlide>
-        <img className='h-[300px]  w-full' src={bannerImg7} alt="" />
+        <img className='h-[350px] w-full object-cover rounded-xl' src={bannerImg7} alt="" />
     </SwiperSlide>
     <SwiperSlide>
-        <img className='h-[300px]  w-full' src={bannerImg8} alt="" />
+        <img className='h-[350px] w-full object-cover rounded-xl' src={bannerImg8} alt="" />
     </SwiperSlide>
   </Swiper>
     </div>

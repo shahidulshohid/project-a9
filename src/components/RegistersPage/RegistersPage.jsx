@@ -1,11 +1,14 @@
 import { useContext, useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { AuthContext } from "../AuthProvider/AuthProvider";
+import { FaEye, FaEyeSlash } from "react-icons/fa";
 
 const RegistersPage = () => {
-  const { handleRegister, handleGoogleLogin, manageProfile, setUser } = useContext(AuthContext);
-  const navigate = useNavigate()
+  const { handleRegister, handleGoogleLogin, manageProfile, setUser } =
+    useContext(AuthContext);
+  const navigate = useNavigate();
   const [error, setError] = useState("");
+  const [showPassword, setShowPassword] = useState(false);
 
   const handleSubmit = (e) => {
     e.preventDefault();
@@ -18,34 +21,32 @@ const RegistersPage = () => {
 
     if (!/[A-B]/.test(password)) {
       setError("Must have an Uppercase letter in the password  ");
-      return
+      return;
     }
 
     if (!/[a-b]/.test(password)) {
       setError("Must have a Lowercase letter in the password ");
-      return
+      return;
     }
 
-    if(password.length < 6) {
-      setError('Length must be at least 6 character ')
-      return
+    if (password.length < 6) {
+      setError("Length must be at least 6 character ");
+      return;
     }
     console.log(name, photo, email, password);
 
-    handleRegister(email, password)
-    .then(res => {
-    manageProfile(name, photo)
-    setUser({displayName:name, photoURL: photo, email:email})
-    navigate('/')
-    })
+    handleRegister(email, password).then((res) => {
+      manageProfile(name, photo);
+      setUser({ displayName: name, photoURL: photo, email: email });
+      navigate("/");
+    });
   };
 
-  const handleGoogleLoginHandler = ()=>{
-    handleGoogleLogin()
-    .then(res => {
-      navigate('/')
-    })
-  }
+  const handleGoogleLoginHandler = () => {
+    handleGoogleLogin().then((res) => {
+      navigate("/");
+    });
+  };
 
   return (
     <div className="min-h-screen flex justify-center items-center">
@@ -90,21 +91,26 @@ const RegistersPage = () => {
               required
             />
           </div>
-          <div className="form-control">
+          <div className="form-control relative">
             <label className="label">
               <span className="label-text">Password</span>
             </label>
             <input
-              type="password"
+              type={showPassword ? "text" : "password"}
               name="password"
               placeholder="password"
               className="input input-bordered"
               required
             />
+
+            <button
+              onClick={() => setShowPassword(!showPassword)}
+              className="btn btn-xs absolute right-5 top-12"
+            >
+              {showPassword ? <FaEyeSlash /> : <FaEye />}
+            </button>
           </div>
-          {
-            error && <p className="text-red-500">{error}</p>
-          }
+          {error && <p className="text-red-500">{error}</p>}
           <div className="form-control mt-6">
             <button className="btn btn-primary text-xl font-semibold">
               Register
