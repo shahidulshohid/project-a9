@@ -12,7 +12,7 @@ const SingleBrand = ({ single }) => {
           <img className="h-[300px] w-full" src={brand_logo} alt="" />
         </figure>
         <div className="card-body">
-          <div className="flex gap-24">
+          <div className="flex gap-24 mb-3">
           <h2 className="card-title text-2xl font-bold">{brand_name}</h2>
           <input className="border-2 w-1/2 rounded-lg p-2 text-lg" type="text" placeholder="search"/>
           </div>

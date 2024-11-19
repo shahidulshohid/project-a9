@@ -1,9 +1,10 @@
 import { useContext, useState } from "react";
-import { Link } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 import { AuthContext } from "../AuthProvider/AuthProvider";
 
 const RegistersPage = () => {
-  const { handleRegister, handleGoogleLogin } = useContext(AuthContext);
+  const { handleRegister, handleGoogleLogin, manageProfile, setUser } = useContext(AuthContext);
+  const navigate = useNavigate()
   const [error, setError] = useState("");
 
   const handleSubmit = (e) => {
@@ -31,8 +32,20 @@ const RegistersPage = () => {
     }
     console.log(name, photo, email, password);
 
-    handleRegister(email, password);
+    handleRegister(email, password)
+    .then(res => {
+    manageProfile(name, photo)
+    setUser({displayName:name, photoURL: photo, email:email})
+    navigate('/')
+    })
   };
+
+  const handleGoogleLoginHandler = ()=>{
+    handleGoogleLogin()
+    .then(res => {
+      navigate('/')
+    })
+  }
 
   return (
     <div className="min-h-screen flex justify-center items-center">
@@ -101,7 +114,7 @@ const RegistersPage = () => {
         <div className="text-left pl-7 -mt-6">
           <button
             className="btn bg-secondary text-white hover:text-secondary text-lg"
-            onClick={handleGoogleLogin}
+            onClick={handleGoogleLoginHandler}
           >
             Logon with Google
           </button>

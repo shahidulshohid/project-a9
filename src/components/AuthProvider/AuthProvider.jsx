@@ -42,7 +42,9 @@ const AuthProvider = ({ children }) => {
     handleGoogleLogin,
     handleLogin,
     handleLogout,
+    manageProfile,
     user,
+    setUser,
     loading,
   };
 

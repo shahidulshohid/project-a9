@@ -11,11 +11,6 @@ const Modal = () => {
             {
                 user && <h2 className="text-2xl text-center font-bold text-black">{user.displayName}</h2>
             }
-          <div className="modal-action">
-            <form method="dialog">
-              <button className="btn text-black text-lg">Close</button>
-            </form>
-          </div>
         </div>
       </dialog>
     </div>

@@ -22,12 +22,14 @@ const Navbar = () => {
           Brands
         </NavLink>
       </li>
-      <li className="text-xl ml-1 bg-none">
-        <NavLink to="/myProfile">
-          <CgProfile />
-          My Profile
-        </NavLink>
-      </li>
+      {user && (
+        <li className="text-xl ml-1 bg-none">
+          <NavLink to="/myProfile">
+            <CgProfile />
+            My Profile
+          </NavLink>
+        </li>
+      )}
     </>
   );
   return (
@@ -76,7 +78,12 @@ const Navbar = () => {
             />
           )}
           {user ? (
-            <NavLink onClick={handleLogout} className="btn btn-secondary text-2xl">LogOut</NavLink>
+            <NavLink
+              onClick={handleLogout}
+              className="btn btn-secondary text-2xl"
+            >
+              LogOut
+            </NavLink>
           ) : (
             <div className="flex gap-2">
               <NavLink to="/login">
