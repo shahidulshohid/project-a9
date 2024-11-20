@@ -20,18 +20,13 @@ const RegistersPage = () => {
     const email = e.target.email.value;
     const password = e.target.password.value;
 
-    if (!/[A-B]/.test(password)) {
-      toast.error('Must have an Uppercase letter in the password', {
-        position:'top-center'
-      })
-      return;
-    }
+    const regex = /^(?=.*[a-z])(?=.*[A-Z]).+$/;
 
-    if (!/[a-b]/.test(password)) {
-      toast.error("Must have a Lowercase letter in the password", {
+    if(!regex.test(password)){
+      toast.error("Must have a Uppercase and Lowercase letter in the password  ", {
         position:'top-center'
       });
-      return;
+      return
     }
 
     if (password.length < 6) {
@@ -144,3 +139,15 @@ const RegistersPage = () => {
 };
 
 export default RegistersPage;
+
+
+
+
+
+
+// Programming-Hero Instructors
+// 10:58 PM
+// function containsUpperAndLower(str) {
+//   const regex = /^(?=.*[a-z])(?=.*[A-Z]).+$/;
+//   return regex.test(str);
+// }

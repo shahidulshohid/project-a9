@@ -4,7 +4,7 @@ import { NavLink } from "react-router-dom";
 
 const MyProfilePage = () => {
     const {user} = useContext(AuthContext)
-    console.log(user)
+    // console.log(user)
     return (
         <div className="bg-purple-500 min-h-screen rounded-xl mt-6">
             <h1 className="text-4xl text-center pt-12 text-black font-semibold">Welcome to our website</h1>
