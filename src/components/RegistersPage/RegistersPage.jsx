@@ -2,6 +2,7 @@ import { useContext, useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { AuthContext } from "../AuthProvider/AuthProvider";
 import { FaEye, FaEyeSlash } from "react-icons/fa";
+import { toast } from "react-toastify";
 
 const RegistersPage = () => {
   const { handleRegister, handleGoogleLogin, manageProfile, setUser } =
@@ -20,26 +21,32 @@ const RegistersPage = () => {
     const password = e.target.password.value;
 
     if (!/[A-B]/.test(password)) {
-      setError("Must have an Uppercase letter in the password  ");
+      toast.error('Must have an Uppercase letter in the password', {
+        position:'top-center'
+      })
       return;
     }
 
     if (!/[a-b]/.test(password)) {
-      setError("Must have a Lowercase letter in the password ");
+      toast.error("Must have a Lowercase letter in the password", {
+        position:'top-center'
+      });
       return;
     }
 
     if (password.length < 6) {
-      setError("Length must be at least 6 character ");
+      toast.error("Length must be at least 6 character", {
+        position:'top-center'
+      });
       return;
     }
-    console.log(name, photo, email, password);
+    // console.log(name, photo, email, password);
 
     handleRegister(email, password).then((res) => {
       manageProfile(name, photo);
-      setUser({ displayName: name, photoURL: photo, email: email });
+      setUser({ displayName: name, photoURL: photo, email: email,});
       navigate("/");
-    });
+    })
   };
 
   const handleGoogleLoginHandler = () => {
@@ -103,12 +110,12 @@ const RegistersPage = () => {
               required
             />
 
-            <button
+            <span
               onClick={() => setShowPassword(!showPassword)}
               className="btn btn-xs absolute right-5 top-12"
             >
               {showPassword ? <FaEyeSlash /> : <FaEye />}
-            </button>
+            </span>
           </div>
           {error && <p className="text-red-500">{error}</p>}
           <div className="form-control mt-6">

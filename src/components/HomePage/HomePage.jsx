@@ -3,6 +3,8 @@ import 'animate.css';
 import React from "react";
 import Banner from "../Banner/Banner";
 import { NavLink, useLoaderData } from "react-router-dom";
+import { CiFacebook } from "react-icons/ci";
+import { FaBehance, FaInstagram, FaLinkedin, FaPinterest, FaTelegram, FaTwitter, FaWhatsapp, FaYoutube } from "react-icons/fa";
 
 const HomePage = () => {
   const data = useLoaderData();
@@ -35,6 +37,25 @@ const HomePage = () => {
               </div>
             </div>
           ))}
+        </Marquee>
+      </section>
+      {/* extra section  */}
+      <section>
+      <h1 className="text-4xl text-center font-bold mt-12 mb-6">
+      Visit with social site
+        </h1>
+        <Marquee pauseOnHover={true}>
+        <div className="flex flex-wrap bg-gray-200 p-4 gap-4">
+        <NavLink to='https://www.facebook.com/' target="_blank"><button  className="flex gap-1 rounded-xl items-center bg-purple-400 p-4 text-xl text-black"><CiFacebook  size={25}/>Facebook</button></NavLink>
+        <NavLink to='https://x.com/home?lang=en' target="_blank"><button  className="flex gap-1 rounded-xl items-center bg-purple-400 p-4 text-xl text-black"><FaTwitter size={25}/>Twitter</button></NavLink>
+        <NavLink to='https://www.instagram.com/' target="_blank"><button  className="flex gap-1 rounded-xl items-center bg-purple-400 p-4 text-xl text-black"><FaInstagram size={25}/>Instagram</button></NavLink>
+        <NavLink to='https://www.linkedin.com/' target="_blank"><button  className="flex gap-1 rounded-xl items-center bg-purple-400 p-4 text-xl text-black"><FaLinkedin size={25}/>Linkedin</button></NavLink>
+        <NavLink to='https://www.pinterest.com/' target="_blank"><button  className="flex gap-1 rounded-xl items-center bg-purple-400 p-4 text-xl text-black"><FaPinterest size={25}/>Pinterest</button></NavLink>
+        <NavLink to='https://www.whatsapp.com/' target="_blank"> <button  className="flex gap-1 rounded-xl items-center bg-purple-400 p-4 text-xl text-black"><FaWhatsapp size={25}/>WhatsApp</button></NavLink>
+        <NavLink to='https://telegram.org/' target="_blank"><button  className="flex gap-1 rounded-xl items-center bg-purple-400 p-4 text-xl text-black"><FaTelegram size={25}/>Telegram</button></NavLink>
+        <NavLink to='https://www.youtube.com/' target="_blank"><button  className="flex gap-1 rounded-xl items-center bg-purple-400 p-4 text-xl text-black"><FaYoutube size={25}/>Youtube</button></NavLink>
+        <NavLink to='https://www.behance.net/' target="_blank"><button  className="flex gap-1 rounded-xl items-center bg-purple-400 p-4 text-xl text-black"><FaBehance size={25}/>Behance</button></NavLink>
+        </div>
         </Marquee>
       </section>
       <section>

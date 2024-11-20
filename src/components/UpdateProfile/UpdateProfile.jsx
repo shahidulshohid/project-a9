@@ -3,7 +3,7 @@ import { AuthContext } from '../AuthProvider/AuthProvider';
 import { useNavigate } from 'react-router-dom';
 
 const UpdateProfile = () => {
-    const {setUser, manageProfile} = useContext(AuthContext)
+    const {setUser, user, manageProfile} = useContext(AuthContext)
     const navigate = useNavigate()
     
     const handleSubmit = (e) => {
@@ -11,10 +11,11 @@ const UpdateProfile = () => {
         const name = e.target.name.value
         const photo = e.target.photo.value
         console.log(name, photo)
-        
+
         setUser({
             displayName: name,
-            photoURL: photo
+            photoURL: photo,
+            email: user.email
         })
 
         manageProfile(name, photo)

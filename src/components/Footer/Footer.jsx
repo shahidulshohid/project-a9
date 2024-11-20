@@ -2,7 +2,7 @@
 import { FaFacebook, FaInstagram, FaLinkedin, FaTwitter } from "react-icons/fa";
 const Footer = () => {
   return (
-    <footer className="footer footer-center bg-gray-300 text-base-content rounded p-10 my-12">
+    <footer className="footer footer-center bg-orange-300 rounded-xl text-base-content p-10 my-12">
       <nav className="grid grid-flow-col gap-4">
         <a className="link link-hover">Brand</a>
         <a className="link link-hover">My profile</a>

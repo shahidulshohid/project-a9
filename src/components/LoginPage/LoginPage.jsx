@@ -45,14 +45,15 @@ const LoginPage = () => {
 
   const handleForgetPassword = () => {
     const email = emailRef.current.value
-    console.log(email)
     if(!email){
-      console.log('please provide a valid email address')
+      toast.error('please provide a valid email address', {
+        position: 'top-center'
+      })
     }
     else{
       sendPasswordResetEmail(auth, email)
       .then(()=>{
-        alert('Password reset email send, please check your email')
+        window.open('https://mail.google.com', '_blank')
       })
     }
   }
