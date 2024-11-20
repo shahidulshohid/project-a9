@@ -1,3 +1,12 @@
+import teamImg1 from '../../assets/team1.jpg'
+import teamImg2 from '../../assets/team2.jpg'
+import teamImg4 from '../../assets/team4.jpg'
+import teamImg5 from '../../assets/team5.jpg'
+import teamImg6 from '../../assets/team6.jpg'
+import teamImg7 from '../../assets/team7.jpg'
+import teamImg8 from '../../assets/team8.jpg'
+import teamImg9 from '../../assets/team9.jpg'
+
 import Marquee from "react-fast-marquee";
 import 'animate.css';
 import React from "react";
@@ -39,7 +48,7 @@ const HomePage = () => {
           ))}
         </Marquee>
       </section>
-      {/* extra section  */}
+      {/* extra social section  */}
       <section>
       <h1 className="text-4xl text-center font-bold mt-12 mb-6">
       Visit with social site
@@ -80,6 +89,46 @@ const HomePage = () => {
                 </div>
               )
           )}
+        </div>
+      </section>
+      {/* extra meet our team section  */}
+      <section className=' mt-24 mb-12'>
+        <h1 className="text-4xl text-center font-bold mt-12 mb-6">
+          Meet Our Team
+        </h1>
+        <div className='grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-5 border p-5 rounded-xl bg-gray-100'>
+          <div className='border-2 p-2 rounded-xl'>
+            <img className='w-full h-[200px] object-fill rounded-xl transform-transition duration-300 hover:scale-110' src={teamImg1} alt="" />
+            <h1 className='text-xl'>Ethan Parker</h1>
+          </div>
+          <div className='border-2 p-2 rounded-xl'>
+            <img className='w-full h-[200px] object-fill rounded-xl transform-transition duration-300 hover:scale-110' src={teamImg2} alt="" />
+            <h1 className='text-xl'>Liam Johnson</h1>
+          </div>
+          <div className='border-2 p-2 rounded-xl'>
+            <img className='w-full h-[200px] object-fill rounded-xl transform-transition duration-300 hover:scale-110' src={teamImg4} alt="" />
+            <h1 className='text-xl'>Emma Brown</h1>
+          </div>
+          <div className='border-2 p-2 rounded-xl'>
+            <img className='w-full h-[200px] object-fill rounded-xl transform-transition duration-300 hover:scale-110' src={teamImg5} alt="" />
+            <h1 className='text-xl'>Olivia Wilson</h1>
+          </div>
+          <div className='border-2 p-2 rounded-xl'>
+            <img className='w-full h-[200px] object-fill rounded-xl transform-transition duration-300 hover:scale-110' src={teamImg6} alt="" />
+            <h1 className='text-xl'>James Taylor</h1>
+          </div>
+          <div className='border-2 p-2 rounded-xl'>
+            <img className='w-full h-[200px] object-fill rounded-xl transform-transition duration-300 hover:scale-110' src={teamImg7} alt="" />
+            <h1 className='text-xl'>Charlotte Moore</h1>
+          </div>
+          <div className='border-2 p-2 rounded-xl'>
+            <img className='w-full h-[200px] object-fill rounded-xl transform-transition duration-300 hover:scale-110' src={teamImg8} alt="" />
+            <h1 className='text-xl'>Lucas Thompson</h1>
+          </div>
+          <div className='border-2 p-2 rounded-xl'>
+            <img className='w-full h-[200px] object-fill rounded-xl transform-transition duration-300 hover:scale-110' src={teamImg9} alt="" />
+            <h1 className='text-xl'>Brown ali</h1>
+          </div>
         </div>
       </section>
     </div>
