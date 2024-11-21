@@ -5,6 +5,8 @@ import { CgProfile } from "react-icons/cg";
 import { RiCoupon2Fill } from "react-icons/ri";
 import { useContext } from "react";
 import { AuthContext } from "../AuthProvider/AuthProvider";
+import 'animate.css';
+
 
 const Navbar = () => {
   const { user, handleLogout } = useContext(AuthContext);
@@ -33,7 +35,8 @@ const Navbar = () => {
     </>
   );
   return (
-    <div className="navbar bg-gray-100 sticky top-0 z-50">
+    <div className=" bg-gray-100 sticky top-0 z-50">
+      <div className="navbar">
       <div className="navbar-start">
         <div className="dropdown">
           <div tabIndex={0} role="button" className="btn btn-ghost lg:hidden">
@@ -96,6 +99,10 @@ const Navbar = () => {
           )}
         </div>
       </div>
+    </div>
+    {
+      user && <h1 className="text-center text-2xl font-bold pb-3 text-purple-600 animate__animated animate__bounce animate__fadeInLeft">Welcome to our website ({user.displayName})</h1>
+    }
     </div>
   );
 };

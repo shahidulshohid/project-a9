@@ -14,6 +14,7 @@ const router = createBrowserRouter([
     {
       path: "/",
       element: <MainLayout></MainLayout>,
+      errorElement: <ErrorPage></ErrorPage>,
       children: [
         {
           path:'/',
@@ -50,10 +51,6 @@ const router = createBrowserRouter([
         {
           path:'/login',
           element:<LoginPage></LoginPage>
-        },
-        {
-          path:'*',
-          element: <ErrorPage></ErrorPage>
         },
         {
           path:'/updateProfile',
