@@ -6,6 +6,7 @@ import { RiCoupon2Fill } from "react-icons/ri";
 import { useContext } from "react";
 import { AuthContext } from "../AuthProvider/AuthProvider";
 import 'animate.css';
+import { MdDeveloperBoard } from "react-icons/md";
 
 
 const Navbar = () => {
@@ -32,6 +33,12 @@ const Navbar = () => {
           </NavLink>
         </li>
       )}
+      <li className="text-xl ml-1 bg-none">
+        <NavLink to="/aboutDev">
+        <MdDeveloperBoard />
+          About Dev
+        </NavLink>
+      </li>
     </>
   );
   return (
