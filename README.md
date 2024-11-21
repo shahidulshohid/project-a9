@@ -1,7 +1,7 @@
 - ** I mentioned something about my project here **:
   - Assignment Category:005.
   - My project name is: A Coupon Collecting Application.
-  - MY project live link: https://silent-ray.surge.sh/.
+  - MY project live link: https://b10-assignment-9.firebaseapp.com/
 
   - ** A brief description some key feature of my project:
   - I am explain here some key of my project like... I have added top brands list with logo. if anyone click on the logo, then he can see all details that specific product. 
